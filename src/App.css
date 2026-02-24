@@ -1,0 +1,220 @@
+/* ===============================
+   GLOBAL VARIABLES (Dynamic Theme)
+================================= */
+
+:root {
+  --primary-color: #4f46e5;
+  --secondary-color: #6366f1;
+  --success-color: #22c55e;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+  --light-bg: #f9fafb;
+  --card-bg: #ffffff;
+  --text-dark: #1f2937;
+  --text-light: #6b7280;
+  --border-radius: 12px;
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   GLOBAL STYLING
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: var(--light-bg);
+  color: var(--text-dark);
+}
+
+.app {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* ===============================
+   BUTTON STYLING
+================================= */
+
+button {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: var(--border-radius);
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow);
+  margin-bottom: 30px;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* ===============================
+   LESSON CARD
+================================= */
+
+.lesson-card {
+  background: var(--card-bg);
+  padding: 25px;
+  margin-bottom: 30px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.lesson-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===============================
+   HEADER SECTION
+================================= */
+
+.lesson-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.lesson-title {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* ===============================
+   DIFFICULTY BADGES
+================================= */
+
+.difficulty-badge {
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  text-transform: capitalize;
+}
+
+/* Dynamic difficulty colors */
+.beginner {
+  background-color: var(--success-color);
+}
+
+.intermediate {
+  background-color: var(--warning-color);
+}
+
+.advanced {
+  background-color: var(--danger-color);
+}
+
+/* ===============================
+   CONTENT SECTION
+================================= */
+
+.lesson-content {
+  margin-bottom: 20px;
+}
+
+.lesson-content h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: var(--primary-color);
+}
+
+.content-text {
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+/* ===============================
+   CODE SECTION
+================================= */
+
+.code-section {
+  margin-bottom: 20px;
+}
+
+.code-section h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: var(--primary-color);
+}
+
+pre {
+  background: #111827;
+  color: #e5e7eb;
+  padding: 15px;
+  border-radius: var(--border-radius);
+  overflow-x: auto;
+}
+
+code {
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+}
+
+/* ===============================
+   KEY CONCEPTS
+================================= */
+
+.key-concepts h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: var(--primary-color);
+}
+
+.concepts-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.concept-tag {
+  background: var(--secondary-color);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.concept-tag:hover {
+  background: var(--primary-color);
+  transform: scale(1.05);
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+  .lesson-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .lesson-title {
+    font-size: 20px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
